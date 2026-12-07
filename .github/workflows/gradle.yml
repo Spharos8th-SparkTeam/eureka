@@ -115,7 +115,7 @@ jobs:
               --name eureka \
               --restart unless-stopped \
               --network spharos \
-              -p 127.0.0.1:8761:8761 \
+              -p 8761:8761 \
               "$IMAGE"
 
             test "$(sudo docker inspect -f '{{.State.Running}}' eureka)" = true
